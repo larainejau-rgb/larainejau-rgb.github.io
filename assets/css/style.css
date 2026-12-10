@@ -146,19 +146,12 @@ h1, h2, h3, h4 { font-family: var(--sans); color: var(--ink); margin: 0; }
 .model .arrow { color: var(--muted); padding-top: 2px; }
 .model .arrow svg { width: 24px; height: 12px; }
 
-.flow { display: grid; grid-template-columns: minmax(0, 1.3fr) 24px minmax(0, 1fr) 24px minmax(0, 1fr); gap: 14px; align-items: start; }
-.flow h4 { font-size: 13.5px; font-weight: 600; color: var(--muted); margin-bottom: 10px; }
-.flow .arrow { color: var(--muted); padding-top: 30px; }
-.flow .arrow svg { width: 22px; height: 12px; }
-.bars { width: 100%; height: 60px; }
-.bars rect { fill: var(--bar); }
-.bars rect.hot { fill: var(--accent); }
-.flow .say { font-style: italic; font-size: 18px; line-height: 1.35; color: var(--ink); margin: 0; padding-top: 10px; }
-.bubble { background: var(--bg); border-radius: 10px 10px 10px 3px; padding: 11px 12px 9px; max-width: 170px; margin-top: 6px; }
-.bubble i { display: block; height: 5px; border-radius: 3px; background: var(--line); margin-bottom: 6px; }
-.bubble i:nth-child(1) { width: 90%; background: var(--bar); }
-.bubble i:nth-child(2) { width: 68%; }
-.bubble i:nth-child(3) { width: 46%; margin-bottom: 0; }
+.scene { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: 26px; align-items: center; }
+.scene img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 8px; }
+.scene h4 { font-size: 13.5px; font-weight: 600; color: var(--muted); margin-bottom: 6px; }
+.scene .say { font-style: italic; font-size: 17px; line-height: 1.4; color: var(--ink); margin: 0 0 18px; }
+.scene .msg { background: var(--bg); border-radius: 8px; padding: 12px 14px; margin: 0; font-family: var(--sans); font-size: 14px; line-height: 1.55; color: var(--text); }
+.caption a { color: inherit; }
 
 /* projects */
 .projects li { padding: 0 0 16px; }
@@ -217,10 +210,9 @@ footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; g
   .section { padding-top: 44px; }
   .lead { font-size: 18.5px; }
   .figure { padding: 22px 18px 18px; }
-  .model, .flow { grid-template-columns: 1fr; gap: 10px; }
-  .model .arrow svg, .flow .arrow svg { transform: rotate(90deg); }
-  .flow .arrow { padding-top: 0; }
-  .flow .say { padding-top: 0; }
+  .model { grid-template-columns: 1fr; gap: 10px; }
+  .model .arrow svg { transform: rotate(90deg); }
+  .scene { grid-template-columns: 1fr; gap: 18px; }
   .news li { grid-template-columns: 76px minmax(0, 1fr); gap: 12px; }
   .facts { grid-template-columns: 1fr; gap: 18px; }
   table { font-size: 14px; }
